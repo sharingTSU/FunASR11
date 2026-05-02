@@ -1,0 +1,6 @@
+key,audio_url,text
+sample_0001,https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/BAC009S0764W0121.wav,阿里云推出了通义千问大模型
+sample_0002,https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/BAC009S0916W0489.wav,魔搭社区提供了丰富的AI模型
+sample_0003,https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/asr_example_cn_en.wav,通义实验室在人工智能领域取得重大突破
+sample_0004,https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/asr_example_en.wav,阿里云和魔搭是重要的技术平台
+sample_0005,https://isv-data.oss-cn-hangzhou.aliyuncs.com/ics/MaaS/ASR/test_audio/BAC009S0764W0121.wav,通义千问是阿里云的智能助手
